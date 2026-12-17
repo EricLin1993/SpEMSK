@@ -1,3 +1,9 @@
+# SpEMSK: Self-Navigated Motion Detection and Spoke-Reordering MSK Dynamic Reconstruction in 3D Radial MRI
+
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![MATLAB](https://img.shields.io/badge/MATLAB-R2025a-orange.svg)](https://www.mathworks.com/products/matlab.html)
+[![Paper](https://img.shields.io/badge/Medical_Image_Analysis-2027-green.svg)](https://doi.org/10.1016/j.media.2026.104345)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.media.2026.104345-informational.svg)](https://doi.org/10.1016/j.media.2026.104345)
 
 ## Related Paper
 
@@ -123,7 +129,7 @@ SpEMSK/
 
 - All helper functions required for reconstruction are included in this repository.
 - The reconstruction utilities have been integrated into portable standalone function files for easier usage and distribution.
-- This repository is intended for research and educational purposes only.
+- This repository is provided as a research demonstration of the method described in the paper.
 
 ---
 
@@ -146,3 +152,15 @@ Lin, E., Calakli, F., Arslan, M. T., Schulte Farina, G., & Warfield, S. K. (2027
   doi     = {10.1016/j.media.2026.104345},
   url     = {https://doi.org/10.1016/j.media.2026.104345}
 }
+```
+
+---
+
+## License
+
+This project is licensed under the [Apache License 2.0](LICENSE).
+
+Third-party files included in this repository retain their original licenses:
+
+- `mirt_csp_simplify/ir_mri_sensemap_sim.m` is extracted from the Michigan Image Reconstruction Toolbox (MIRT) by Jeff Fessler and is distributed under the MIT License (see the notice in the file).
+- `Helpers/common/imxshow.m` is by W. Scott Hoge and is distributed under the terms of the NCIGT Fast Imaging Library.
